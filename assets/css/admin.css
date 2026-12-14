@@ -1,0 +1,70 @@
+.lbo-wrap .lbo-forms {
+	max-width: 960px;
+	margin-bottom: 2em;
+}
+
+.lbo-wrap .lbo-forms td {
+	vertical-align: middle;
+}
+
+.lbo-badge {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 10px;
+	background: #f0f0f1;
+	color: #50575e;
+	font-size: 12px;
+	line-height: 1.6;
+	white-space: nowrap;
+}
+
+.lbo-badge--success {
+	background: #edfaef;
+	color: #00450c;
+}
+
+.lbo-badge--warning,
+.lbo-badge--retrying,
+.lbo-badge--pending {
+	background: #fcf9e8;
+	color: #614200;
+}
+
+.lbo-badge--failed {
+	background: #fcf0f1;
+	color: #8a2424;
+}
+
+.lbo-wrap .lbo-multi {
+	min-width: 320px;
+}
+
+.lbo-wrap select {
+	max-width: 100%;
+}
+
+.lbo-wrap .lbo-odoo-field {
+	font-size: 11px;
+	font-weight: 400;
+}
+
+.lbo-wrap .lbo-id {
+	color: #646970;
+}
+
+#lbo-test-result {
+	max-width: 760px;
+}
+
+.lbo-wrap .spinner {
+	float: none;
+	margin-top: 0;
+}
+
+.wp-list-table .column-attempts {
+	width: 80px;
+}
+
+.wp-list-table .column-status {
+	width: 175px;
+}

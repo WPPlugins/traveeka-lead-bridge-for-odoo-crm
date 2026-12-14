@@ -1,0 +1,676 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Traveeka Lead Bridge for Odoo CRM 1.0.0\n"
+"Report-Msgid-Bugs-To: https://www.traveeka.be/\n"
+"POT-Creation-Date: 2026-12-07T13:40:29+00:00\n"
+"PO-Revision-Date: 2026-11-13 15:09+0000\n"
+"Last-Translator: Traveeka\n"
+"Language-Team: Traveeka\n"
+"Language: fr_BE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Domain: traveeka-lead-bridge-for-odoo-crm\n"
+
+#. Plugin Name of the plugin
+#: traveeka-lead-bridge-for-odoo-crm.php src/admin/class-admin.php:61
+#: src/admin/class-settings-page.php:381 src/class-privacy.php:144
+msgid "Traveeka Lead Bridge for Odoo CRM"
+msgstr "Traveeka Lead Bridge for Odoo CRM"
+
+#. Author URI of the plugin
+#: traveeka-lead-bridge-for-odoo-crm.php
+msgid "https://www.traveeka.be/"
+msgstr ""
+
+#. Description of the plugin
+#: traveeka-lead-bridge-for-odoo-crm.php
+msgid "Sends Contact Form 7, WPForms, Gravity Forms, Elementor Pro and Fluent Forms submissions to Odoo CRM as leads."
+msgstr "Envoie les formulaires Contact Form 7, WPForms, Gravity Forms, Elementor Pro et Fluent Forms vers Odoo CRM sous forme de pistes."
+
+#. Author of the plugin
+#: traveeka-lead-bridge-for-odoo-crm.php
+msgid "Traveeka"
+msgstr ""
+
+#: traveeka-lead-bridge-for-odoo-crm.php:32
+msgid "Traveeka Lead Bridge for Odoo CRM is incomplete: the vendor directory is missing. Please reinstall the plugin from the release zip."
+msgstr "Traveeka Lead Bridge for Odoo CRM est incomplet : le dossier vendor est manquant. Réinstallez l’extension à partir du zip de la version."
+
+#: src/admin/class-admin.php:62
+msgid "Lead Bridge"
+msgstr "Lead Bridge"
+
+#: src/admin/class-admin.php:69 src/admin/class-admin.php:139
+msgid "Settings"
+msgstr "Réglages"
+
+#: src/admin/class-admin.php:70 src/admin/class-forms-page.php:103
+msgid "Forms"
+msgstr "Formulaires"
+
+#: src/admin/class-admin.php:72
+msgid "Log"
+msgstr "Journal"
+
+#: src/admin/class-admin.php:108
+msgid "Testing…"
+msgstr "Test en cours…"
+
+#: src/admin/class-admin.php:109
+msgid "The request failed. Check your network connection."
+msgstr "La requête a échoué. Vérifiez votre connexion réseau."
+
+#: src/admin/class-admin.php:110
+msgid "Delete this log entry permanently?"
+msgstr "Supprimer définitivement cette entrée du journal ?"
+
+#: src/admin/class-forms-page.php:50
+msgid "Lead title"
+msgstr "Titre de la piste"
+
+#: src/admin/class-forms-page.php:50
+msgid "Empty: \"Form title: contact name\"."
+msgstr "Vide : « Titre du formulaire : nom du contact »."
+
+#: src/admin/class-forms-page.php:51 src/class-email-service.php:42
+msgid "Contact name"
+msgstr "Nom du contact"
+
+#: src/admin/class-forms-page.php:51
+msgid "Select first and last name to combine them."
+msgstr "Sélectionnez prénom et nom pour les combiner."
+
+#: src/admin/class-forms-page.php:52 src/admin/class-log-list-table.php:49
+#: src/class-email-service.php:43
+msgid "E-mail"
+msgstr "E-mail"
+
+#: src/admin/class-forms-page.php:52
+msgid "Used to find an existing contact in Odoo."
+msgstr "Sert à retrouver un contact existant dans Odoo."
+
+#: src/admin/class-forms-page.php:53 src/class-email-service.php:44
+msgid "Phone"
+msgstr "Téléphone"
+
+#: src/admin/class-forms-page.php:54 src/class-email-service.php:45
+msgid "Company name"
+msgstr "Nom de la société"
+
+#: src/admin/class-forms-page.php:55
+msgid "Notes / message"
+msgstr "Notes / message"
+
+#: src/admin/class-forms-page.php:55
+msgid "Several fields are added with their label."
+msgstr "Plusieurs champs sont ajoutés avec leur libellé."
+
+#: src/admin/class-forms-page.php:66 src/admin/class-log-page.php:194
+#: src/admin/class-settings-page.php:377
+msgid "You do not have permission to access this page."
+msgstr "Vous n’avez pas l’autorisation d’accéder à cette page."
+
+#: src/admin/class-forms-page.php:109
+msgid "No supported form plugin is active. Supported: Contact Form 7, WPForms, Gravity Forms, Elementor Pro Forms and Fluent Forms."
+msgstr "Aucune extension de formulaire prise en charge n’est active. Prises en charge : Contact Form 7, WPForms, Gravity Forms, Elementor Pro Forms et Fluent Forms."
+
+#: src/admin/class-forms-page.php:113
+msgid "Only forms with an enabled mapping that includes an e-mail or phone field are sent to Odoo."
+msgstr "Seuls les formulaires avec un mappage activé comprenant un champ e-mail ou téléphone sont envoyés à Odoo."
+
+#: src/admin/class-forms-page.php:129
+msgid "No Elementor forms found yet. Forms appear here once they are published or after the first submission."
+msgstr "Aucun formulaire Elementor trouvé pour l’instant. Les formulaires apparaissent ici une fois publiés ou après le premier envoi."
+
+#: src/admin/class-forms-page.php:131
+msgid "No forms found."
+msgstr "Aucun formulaire trouvé."
+
+#: src/admin/class-forms-page.php:138 src/admin/class-log-list-table.php:48
+#: src/class-privacy.php:84
+msgid "Form"
+msgstr "Formulaire"
+
+#: src/admin/class-forms-page.php:139
+msgid "ID"
+msgstr "ID"
+
+#: src/admin/class-forms-page.php:140 src/admin/class-log-list-table.php:50
+msgid "Status"
+msgstr "État"
+
+#: src/admin/class-forms-page.php:141
+msgid "Actions"
+msgstr "Actions"
+
+#: src/admin/class-forms-page.php:149
+msgid "Not configured"
+msgstr "Non configuré"
+
+#: src/admin/class-forms-page.php:151
+msgid "Active"
+msgstr "Actif"
+
+#: src/admin/class-forms-page.php:153
+msgid "Disabled"
+msgstr "Désactivé"
+
+#: src/admin/class-forms-page.php:155
+msgid "Incomplete: map e-mail or phone"
+msgstr "Incomplet : associez l’e-mail ou le téléphone"
+
+#: src/admin/class-forms-page.php:172
+msgid "Edit mapping"
+msgstr "Modifier le mappage"
+
+#. translators: 1: form plugin name, 2: form title.
+#: src/admin/class-forms-page.php:198
+#, php-format
+msgid "Mapping: %1$s – %2$s"
+msgstr "Mappage : %1$s – %2$s"
+
+#: src/admin/class-forms-page.php:200
+msgid "All forms"
+msgstr "Tous les formulaires"
+
+#: src/admin/class-forms-page.php:204
+msgid "The fields of this form could not be read. Submit the form once and reload this page."
+msgstr "Les champs de ce formulaire n’ont pas pu être lus. Envoyez le formulaire une fois puis rechargez cette page."
+
+#: src/admin/class-forms-page.php:214
+msgid "Send to Odoo"
+msgstr "Envoyer vers Odoo"
+
+#: src/admin/class-forms-page.php:215
+msgid "Create a lead in Odoo for every submission of this form"
+msgstr "Créer une piste dans Odoo pour chaque envoi de ce formulaire"
+
+#: src/admin/class-forms-page.php:228
+msgid "— not mapped —"
+msgstr "— non associé —"
+
+#: src/admin/class-forms-page.php:235
+msgid "Hold Ctrl/Cmd to select several fields."
+msgstr "Maintenez Ctrl/Cmd pour sélectionner plusieurs champs."
+
+#: src/admin/class-forms-page.php:241
+msgid "Other fields"
+msgstr "Autres champs"
+
+#: src/admin/class-forms-page.php:242
+msgid "Add all other filled-in fields to the lead notes"
+msgstr "Ajouter tous les autres champs remplis aux notes de la piste"
+
+#: src/admin/class-forms-page.php:245
+msgid "Save mapping"
+msgstr "Enregistrer le mappage"
+
+#: src/admin/class-forms-page.php:261 src/admin/class-log-page.php:96
+#: src/admin/class-log-page.php:124
+msgid "You do not have permission to do this."
+msgstr "Vous n’avez pas l’autorisation de faire cela."
+
+#: src/admin/class-forms-page.php:265
+msgid "Unknown form."
+msgstr "Formulaire inconnu."
+
+#: src/admin/class-forms-page.php:304
+msgid "Mapping saved."
+msgstr "Mappage enregistré."
+
+#: src/admin/class-forms-page.php:306
+msgid "Mapping saved, but nothing will be sent until an e-mail or phone field is mapped."
+msgstr "Mappage enregistré, mais rien ne sera envoyé tant qu’un champ e-mail ou téléphone n’est pas associé."
+
+#: src/admin/class-log-list-table.php:47 src/class-privacy.php:80
+msgid "Date"
+msgstr "Date"
+
+#: src/admin/class-log-list-table.php:51
+msgid "Attempts"
+msgstr "Tentatives"
+
+#: src/admin/class-log-list-table.php:52
+msgid "Odoo"
+msgstr "Odoo"
+
+#: src/admin/class-log-list-table.php:53
+msgid "Message"
+msgstr "Message"
+
+#: src/admin/class-log-list-table.php:79
+msgid "Retry"
+msgstr "Réessayer"
+
+#: src/admin/class-log-list-table.php:80 src/admin/class-log-list-table.php:212
+msgid "Delete"
+msgstr "Supprimer"
+
+#: src/admin/class-log-list-table.php:91
+msgid "Queued"
+msgstr "En file d’attente"
+
+#: src/admin/class-log-list-table.php:92
+msgid "Retrying"
+msgstr "Nouvel essai prévu"
+
+#: src/admin/class-log-list-table.php:93
+msgid "Sent"
+msgstr "Envoyé"
+
+#: src/admin/class-log-list-table.php:94
+msgid "Failed"
+msgstr "Échoué"
+
+#: src/admin/class-log-list-table.php:113
+msgid "All"
+msgstr "Tous"
+
+#: src/admin/class-log-list-table.php:176
+msgid "No submissions logged yet."
+msgstr "Aucun envoi enregistré pour l’instant."
+
+#: src/admin/class-log-list-table.php:206
+msgid "Retry now"
+msgstr "Réessayer maintenant"
+
+#. translators: %s: human readable time difference, e.g. "5 mins".
+#: src/admin/class-log-list-table.php:246
+#, php-format
+msgid "next in %s"
+msgstr "prochain essai dans %s"
+
+#: src/admin/class-log-list-table.php:263
+msgid "Sent by e-mail"
+msgstr "Envoyé par e-mail"
+
+#. translators: %d: Odoo lead id.
+#: src/admin/class-log-list-table.php:271
+#, php-format
+msgid "Lead #%d"
+msgstr "Piste n° %d"
+
+#: src/admin/class-log-page.php:206
+msgid "Odoo Lead Log"
+msgstr "Journal des pistes Odoo"
+
+#. translators: %d: number of entries.
+#: src/admin/class-log-page.php:211
+#, php-format
+msgid "%d entry queued for sending."
+msgid_plural "%d entries queued for sending."
+msgstr[0] "%d entrée mise en file d’attente."
+msgstr[1] "%d entrées mises en file d’attente."
+
+#. translators: %d: number of entries.
+#: src/admin/class-log-page.php:214
+#, php-format
+msgid "%d entry deleted."
+msgid_plural "%d entries deleted."
+msgstr[0] "%d entrée supprimée."
+msgstr[1] "%d entrées supprimées."
+
+#: src/admin/class-log-page.php:221
+msgid "Search"
+msgstr "Rechercher"
+
+#: src/admin/class-settings-page.php:54
+msgid "Delivery"
+msgstr "Envoi"
+
+#: src/admin/class-settings-page.php:55
+msgid "Odoo connection (API only)"
+msgstr "Connexion Odoo (API uniquement)"
+
+#: src/admin/class-settings-page.php:56
+msgid "Leads (API only)"
+msgstr "Pistes (API uniquement)"
+
+#: src/admin/class-settings-page.php:57
+msgid "Attribution, queue and privacy"
+msgstr "Attribution, file d’attente et confidentialité"
+
+#: src/admin/class-settings-page.php:60
+msgid "Send leads via"
+msgstr "Envoyer les pistes via"
+
+#: src/admin/class-settings-page.php:61
+msgid "E-mail address of the sales team"
+msgstr "Adresse e-mail de l’équipe commerciale"
+
+#: src/admin/class-settings-page.php:62
+msgid "Sender of the e-mail"
+msgstr "Expéditeur de l’e-mail"
+
+#: src/admin/class-settings-page.php:63
+msgid "Odoo URL"
+msgstr "URL Odoo"
+
+#: src/admin/class-settings-page.php:64
+msgid "Database"
+msgstr "Base de données"
+
+#: src/admin/class-settings-page.php:65
+msgid "API key"
+msgstr "Clé API"
+
+#: src/admin/class-settings-page.php:66
+msgid "API protocol"
+msgstr "Protocole API"
+
+#: src/admin/class-settings-page.php:67
+msgid "Username (XML-RPC only)"
+msgstr "Identifiant (XML-RPC uniquement)"
+
+#: src/admin/class-settings-page.php:68
+msgid "Create as"
+msgstr "Créer en tant que"
+
+#: src/admin/class-settings-page.php:69
+msgid "Sales team ID"
+msgstr "ID de l’équipe commerciale"
+
+#: src/admin/class-settings-page.php:70
+msgid "Contacts"
+msgstr "Contacts"
+
+#: src/admin/class-settings-page.php:71
+msgid "UTM / gclid capture"
+msgstr "Capture UTM / gclid"
+
+#: src/admin/class-settings-page.php:72
+msgid "UTM records"
+msgstr "Enregistrements UTM"
+
+#: src/admin/class-settings-page.php:73
+msgid "gclid field in Odoo"
+msgstr "Champ gclid dans Odoo"
+
+#: src/admin/class-settings-page.php:74
+msgid "Max attempts"
+msgstr "Tentatives max."
+
+#: src/admin/class-settings-page.php:75
+msgid "Report failures to"
+msgstr "Signaler les échecs à"
+
+#: src/admin/class-settings-page.php:76
+msgid "Keep log for"
+msgstr "Conserver le journal"
+
+#: src/admin/class-settings-page.php:111
+msgid "Enter a valid e-mail address for the Odoo sales team."
+msgstr "Saisissez une adresse e-mail valide pour l’équipe commerciale Odoo."
+
+#: src/admin/class-settings-page.php:129
+msgid "The Odoo URL now points to another server, so the stored API key was removed. Enter the API key for the new server."
+msgstr "L’URL Odoo pointe désormais vers un autre serveur. La clé API enregistrée a donc été supprimée. Saisissez la clé API du nouveau serveur."
+
+#: src/admin/class-settings-page.php:150
+msgid "The e-mail address for failure reports is not valid. The previous value was kept."
+msgstr "L’adresse e-mail pour les rapports d’échec n’est pas valide. La valeur précédente a été conservée."
+
+#: src/admin/class-settings-page.php:155
+msgid "The gclid field must be a custom Odoo field starting with \"x_\". The value was not saved."
+msgstr "Le champ gclid doit être un champ Odoo personnalisé commençant par « x_ ». La valeur n’a pas été enregistrée."
+
+#: src/admin/class-settings-page.php:161
+msgid "The Odoo URL is not valid."
+msgstr "L’URL Odoo n’est pas valide."
+
+#: src/admin/class-settings-page.php:164
+msgid "XML-RPC needs both a database name and a username."
+msgstr "XML-RPC nécessite un nom de base de données et un identifiant."
+
+#: src/admin/class-settings-page.php:179
+msgid "Create an API key in Odoo under Preferences → Account Security → New API Key. Odoo 19+ uses the JSON-2 API; older versions fall back to XML-RPC."
+msgstr "Créez une clé API dans Odoo via Préférences → Sécurité du compte → Nouvelle clé API. Odoo 19+ utilise l’API JSON-2 ; les versions plus anciennes passent par XML-RPC."
+
+#: src/admin/class-settings-page.php:202
+msgid "Odoo API (recommended)"
+msgstr "API Odoo (recommandé)"
+
+#: src/admin/class-settings-page.php:203
+msgid "E-mail to the sales team"
+msgstr "E-mail à l’équipe commerciale"
+
+#: src/admin/class-settings-page.php:206
+msgid "E-mail is meant for Odoo Online plans without the API. Phone, company and campaign data are then only in the message, and the plugin cannot check whether Odoo created the lead."
+msgstr "L’e-mail est destiné aux abonnements Odoo Online sans API. Le téléphone, la société et les données de campagne figurent alors uniquement dans le message, et l’extension ne peut pas vérifier si Odoo a créé la piste."
+
+#: src/admin/class-settings-page.php:211
+msgid "E-mail only. In Odoo: CRM → Configuration → Sales Teams → Email Alias. Accept e-mails from Everyone."
+msgstr "E-mail uniquement. Dans Odoo : CRM → Configuration → Équipes commerciales → Alias e-mail. Acceptez les e-mails de tout le monde."
+
+#: src/admin/class-settings-page.php:220
+msgid "This website"
+msgstr "Ce site web"
+
+#: src/admin/class-settings-page.php:221
+msgid "The visitor"
+msgstr "Le visiteur"
+
+#: src/admin/class-settings-page.php:224
+msgid "E-mail only. This website: most reliable, but Odoo shows the address of the website on the lead; the address of the visitor is in the message. The visitor: Odoo shows the right address, but mail servers may refuse the e-mail and many SMTP plugins replace the sender."
+msgstr "E-mail uniquement. Ce site web : le plus fiable, mais Odoo affiche l’adresse du site sur la piste ; l’adresse du visiteur figure dans le message. Le visiteur : Odoo affiche la bonne adresse, mais les serveurs de messagerie peuvent refuser l’e-mail et de nombreuses extensions SMTP remplacent l’expéditeur."
+
+#: src/admin/class-settings-page.php:230
+msgid "is defined in wp-config.php and is used instead of a stored URL."
+msgstr "est définie dans wp-config.php et est utilisée à la place d’une URL enregistrée."
+
+#: src/admin/class-settings-page.php:238
+msgid "Required for XML-RPC and for Odoo servers hosting several databases."
+msgstr "Obligatoire pour XML-RPC et pour les serveurs Odoo hébergeant plusieurs bases de données."
+
+#: src/admin/class-settings-page.php:243
+msgid "Login of the Odoo user that owns the API key. Only used for Odoo 18 and older."
+msgstr "Identifiant de l’utilisateur Odoo propriétaire de la clé API. Utilisé uniquement pour Odoo 18 et antérieur."
+
+#: src/admin/class-settings-page.php:248
+msgid "is defined in wp-config.php and is used instead of a stored key."
+msgstr "est défini dans wp-config.php et remplace la clé enregistrée."
+
+#: src/admin/class-settings-page.php:252
+msgid "is ignored: on a multisite network it is only used when LEAD_BRIDGE_ODOO_URL is also defined in wp-config.php."
+msgstr "est ignorée : dans un réseau multisite, elle n’est utilisée que si LEAD_BRIDGE_ODOO_URL est également définie dans wp-config.php."
+
+#: src/admin/class-settings-page.php:259
+msgid "Saved – leave empty to keep"
+msgstr "Enregistrée – laisser vide pour la conserver"
+
+#: src/admin/class-settings-page.php:265
+msgid "Remove the stored API key"
+msgstr "Supprimer la clé API enregistrée"
+
+#: src/admin/class-settings-page.php:268
+msgid "Odoo 20 and newer: choose the RPC scope when you create the key, not MCP, and do not use a read-only key."
+msgstr "Odoo 20 et versions ultérieures : lors de la création de la clé, choisissez la portée RPC, pas MCP, et n’utilisez pas de clé en lecture seule."
+
+#: src/admin/class-settings-page.php:269
+msgid "The key is stored in the WordPress database and is never shown again. It is removed when the Odoo URL changes to another server. For extra safety, define LEAD_BRIDGE_ODOO_API_KEY and LEAD_BRIDGE_ODOO_URL in wp-config.php instead."
+msgstr "La clé est enregistrée dans la base de données WordPress et n’est plus jamais affichée. Elle est supprimée lorsque l’URL Odoo change de serveur. Pour plus de sécurité, définissez plutôt LEAD_BRIDGE_ODOO_API_KEY et LEAD_BRIDGE_ODOO_URL dans wp-config.php."
+
+#: src/admin/class-settings-page.php:274
+msgid "Automatic (detect Odoo version)"
+msgstr "Automatique (détecter la version d’Odoo)"
+
+#: src/admin/class-settings-page.php:275
+msgid "JSON-2 API (Odoo 19+)"
+msgstr "API JSON-2 (Odoo 19+)"
+
+#: src/admin/class-settings-page.php:276
+msgid "XML-RPC (Odoo 18 and older)"
+msgstr "XML-RPC (Odoo 18 et antérieur)"
+
+#: src/admin/class-settings-page.php:287
+msgid "Lead"
+msgstr "Piste"
+
+#: src/admin/class-settings-page.php:288
+msgid "Opportunity"
+msgstr "Opportunité"
+
+#: src/admin/class-settings-page.php:291
+msgid "Choose Opportunity when the Leads option is disabled in the Odoo CRM settings."
+msgstr "Choisissez Opportunité lorsque l’option Pistes est désactivée dans les réglages CRM d’Odoo."
+
+#: src/admin/class-settings-page.php:296
+msgid "Optional. Leave 0 to let Odoo pick the default sales team."
+msgstr "Facultatif. Laissez 0 pour qu’Odoo choisisse l’équipe commerciale par défaut."
+
+#: src/admin/class-settings-page.php:300
+msgid "Create a contact in Odoo when no contact with the same e-mail address exists. Existing contacts are always linked instead of duplicated."
+msgstr "Créer un contact dans Odoo lorsqu’aucun contact avec la même adresse e-mail n’existe. Les contacts existants sont toujours liés au lieu d’être dupliqués."
+
+#: src/admin/class-settings-page.php:304
+msgid "Remember utm_source, utm_medium, utm_campaign, utm_term, utm_content and gclid of the first visit in a first-party cookie (lbo_attribution)."
+msgstr "Mémoriser utm_source, utm_medium, utm_campaign, utm_term, utm_content et gclid de la première visite dans un cookie interne (lbo_attribution)."
+
+#: src/admin/class-settings-page.php:305
+msgid "This is a marketing cookie: mention it in your cookie policy, or use the lead_bridge_odoo_capture_attribution filter to tie it to your consent tool."
+msgstr "Il s’agit d’un cookie marketing : mentionnez-le dans votre politique de cookies ou utilisez le filtre lead_bridge_odoo_capture_attribution pour le lier à votre outil de consentement."
+
+#: src/admin/class-settings-page.php:309
+msgid "Link the lead to Odoo UTM source, medium and campaign records (created when missing)."
+msgstr "Lier la piste aux sources, supports et campagnes UTM d’Odoo (créés s’ils n’existent pas)."
+
+#: src/admin/class-settings-page.php:314
+msgid "Optional custom field on crm.lead. The gclid is always added to the lead description as well."
+msgstr "Champ personnalisé facultatif sur crm.lead. Le gclid est toujours ajouté également à la description de la piste."
+
+#: src/admin/class-settings-page.php:319
+msgid "Failed sends are retried with exponential backoff (1, 2, 4, 8… minutes). With 10 attempts the plugin keeps trying for about 8.5 hours."
+msgstr "Les envois échoués sont réessayés avec un délai exponentiel (1, 2, 4, 8… minutes). Avec 10 tentatives, l’extension continue d’essayer pendant environ 8,5 heures."
+
+#: src/admin/class-settings-page.php:324
+msgid "Receives an e-mail when a lead could not be sent and the plugin has stopped trying, at most once per hour. Leave empty to switch this off."
+msgstr "Reçoit un e-mail lorsqu’une piste n’a pas pu être envoyée et que l’extension a cessé d’essayer, au maximum une fois par heure. Laissez vide pour désactiver."
+
+#: src/admin/class-settings-page.php:328
+msgid "days"
+msgstr "jours"
+
+#: src/admin/class-settings-page.php:329
+msgid "Sent and failed entries contain personal data and are deleted after this period. 0 keeps them forever."
+msgstr "Les entrées envoyées et échouées contiennent des données personnelles et sont supprimées après cette période. 0 les conserve indéfiniment."
+
+#: src/admin/class-settings-page.php:392 src/admin/class-settings-page.php:401
+msgid "Test connection"
+msgstr "Tester la connexion"
+
+#: src/admin/class-settings-page.php:393
+msgid "Uses the saved settings. Save your changes first."
+msgstr "Utilise les réglages enregistrés. Enregistrez d’abord vos modifications."
+
+#: src/admin/class-settings-page.php:396
+msgid "This sends a test lead by e-mail."
+msgstr "Ceci envoie une piste de test par e-mail."
+
+#: src/admin/class-settings-page.php:407
+msgid "Traveeka Lead Bridge for Odoo CRM is developed by Traveeka BV, an independent third party. It is not developed, endorsed or supported by Odoo S.A. Odoo is a trademark of Odoo S.A."
+msgstr "Traveeka Lead Bridge for Odoo CRM est développé par Traveeka BV, un tiers indépendant. Il n’est ni développé, ni approuvé, ni pris en charge par Odoo S.A. Odoo est une marque déposée d’Odoo S.A."
+
+#: src/admin/class-settings-page.php:421
+msgid "You are not allowed to do this."
+msgstr "Vous n’êtes pas autorisé à faire cela."
+
+#. translators: %s: e-mail address.
+#: src/admin/class-settings-page.php:428
+#, php-format
+msgid "Test e-mail sent to %s. Check in Odoo whether a lead was created."
+msgstr "E-mail de test envoyé à %s. Vérifiez dans Odoo si une piste a été créée."
+
+#. translators: %s: error message returned by Odoo or the HTTP layer.
+#: src/admin/class-settings-page.php:435
+#, php-format
+msgid "Connection failed: %s"
+msgstr "Échec de la connexion : %s"
+
+#. translators: 1: Odoo major version, 2: protocol name, 3: number of leads, 4: number of contacts.
+#: src/admin/class-settings-page.php:443
+#, php-format
+msgid "Connected to Odoo %1$d via %2$s. Access OK: %3$d leads, %4$d contacts visible."
+msgstr "Connecté à Odoo %1$d via %2$s. Accès OK : %3$d pistes, %4$d contacts visibles."
+
+#. translators: 1: protocol name, 2: number of leads, 3: number of contacts.
+#: src/admin/class-settings-page.php:445
+#, php-format
+msgid "Connected via %1$s. Access OK: %2$d leads, %3$d contacts visible."
+msgstr "Connecté via %1$s. Accès OK : %2$d pistes, %3$d contacts visibles."
+
+#: src/class-email-service.php:36
+msgid "The e-mail address of the Odoo sales team is not configured."
+msgstr "L’adresse e-mail de l’équipe commerciale Odoo n’est pas configurée."
+
+#. translators: %s: error message of the mail system.
+#: src/class-email-service.php:70
+#, php-format
+msgid "WordPress could not send the e-mail. %s"
+msgstr "WordPress n’a pas pu envoyer l’e-mail. %s"
+
+#. translators: %s: site name.
+#: src/class-email-service.php:86
+#, php-format
+msgid "Lead Bridge test from %s"
+msgstr "Test Lead Bridge de %s"
+
+#: src/class-email-service.php:87
+msgid "This is a test. You can delete this lead."
+msgstr "Ceci est un test. Vous pouvez supprimer cette piste."
+
+#. translators: %s: site name.
+#: src/class-failure-notifier.php:49
+#, php-format
+msgid "[%s] A lead was not sent to Odoo"
+msgstr "[%s] Une piste n’a pas été envoyée à Odoo"
+
+#. translators: %d: log entry number.
+#: src/class-failure-notifier.php:52
+#, php-format
+msgid "Lead Bridge could not send log entry #%d to Odoo and has stopped trying."
+msgstr "Lead Bridge n’a pas pu envoyer l’entrée #%d du journal à Odoo et a cessé d’essayer."
+
+#: src/class-failure-notifier.php:53
+msgid "Open the log to see the error, fix the problem and retry the failed entries:"
+msgstr "Ouvrez le journal pour voir l’erreur, corrigez le problème et réessayez les entrées échouées :"
+
+#: src/class-failure-notifier.php:55
+msgid "You receive at most one of these e-mails per hour, so more leads may have failed."
+msgstr "Vous recevez au maximum un e-mail de ce type par heure : d’autres pistes ont donc pu échouer."
+
+#: src/class-odoo-service.php:45
+msgid "The Odoo URL is not configured."
+msgstr "L’URL Odoo n’est pas configurée."
+
+#: src/class-privacy.php:46 src/class-privacy.php:61
+msgid "Traveeka Lead Bridge for Odoo CRM log"
+msgstr "Journal Traveeka Lead Bridge for Odoo CRM"
+
+#: src/class-privacy.php:103
+msgid "Form submissions sent to Odoo"
+msgstr "Envois de formulaires transmis à Odoo"
+
+#: src/class-privacy.php:129
+msgid "Leads already created in Odoo are not removed; erase them in Odoo."
+msgstr "Les pistes déjà créées dans Odoo ne sont pas supprimées ; effacez-les dans Odoo."
+
+#: src/class-privacy.php:146
+msgid "When you submit a contact form, the information you enter (such as your name, e-mail address, phone number and message) is sent to our CRM system (Odoo) so we can follow up on your request. A copy is kept temporarily on this website to guarantee delivery."
+msgstr "Lorsque vous envoyez un formulaire de contact, les informations saisies (nom, adresse e-mail, numéro de téléphone et message, par exemple) sont transmises à notre CRM (Odoo) afin que nous puissions donner suite à votre demande. Une copie est conservée temporairement sur ce site pour garantir la transmission."
+
+#: src/class-privacy.php:147
+msgid "If you arrive through an advertising or campaign link, a first-party cookie (lbo_attribution, 90 days) stores the campaign parameters of that first visit (utm_source, utm_medium, utm_campaign, utm_term, utm_content, gclid) and sends them along with your form submission."
+msgstr "Si vous arrivez via un lien publicitaire ou de campagne, un cookie interne (lbo_attribution, 90 jours) enregistre les paramètres de campagne de cette première visite (utm_source, utm_medium, utm_campaign, utm_term, utm_content, gclid) et les transmet avec votre formulaire."
+
+#. translators: Default lead title. {form} = form title, {contact} = contact name or e-mail. Keep the placeholders.
+#: src/class-submission-handler.php:61
+msgid "{form}: {contact}"
+msgstr "{form} : {contact}"
+
+#. translators: %d: HTTP status code.
+#: src/class-wp-http-client.php:54
+#, php-format
+msgid "The Odoo URL redirects to another address (HTTP %d). Enter the final URL in the settings."
+msgstr "L’URL Odoo redirige vers une autre adresse (HTTP %d). Saisissez l’URL finale dans les réglages."
