@@ -4,7 +4,7 @@ Tags: crm, leads, odoo, contact form 7, wpforms
 Requires at least: 6.9
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -88,7 +88,7 @@ Each submission is sent to the e-mail alias of your sales team (in Odoo: *CRM �
 
 = Does a problem in Odoo break my forms? =
 
-No. Submissions are stored and queued first; sending happens in the background. If Odoo is unreachable, the plugin retries with increasing delays (1, 2, 4, 8 … minutes): 10 attempts in about 8.5 hours by default. After a timeout while creating the lead, it waits at least 6 hours, because the lead may already exist. Permanent errors (for example missing access rights) are shown in the log and can be retried manually after fixing them. When the plugin stops trying, it sends an e-mail (at most one per hour, without visitor data) to the address in the settings, by default the administrator of the site.
+No. Submissions are stored and queued first; sending happens in the background. If Odoo is unreachable, the plugin retries with increasing delays (1, 2, 4, 8 … minutes): 10 attempts in about 8.5 hours by default. After a timeout or a lost connection while creating the lead, it waits at least 6 hours, because the lead may already exist. Permanent errors (for example missing access rights) are shown in the log and can be retried manually after fixing them. When the plugin stops trying, it sends an e-mail (at most one per hour, without visitor data) to the address in the settings, by default the administrator of the site.
 
 = Why do I have to enter the API key again after changing the Odoo URL? =
 
@@ -126,6 +126,10 @@ Create a custom field on the Lead model (for example with Odoo Studio: `x_studio
 
 == Changelog ==
 
+= 1.0.1 =
+* Reliability: when the connection to Odoo is lost after the lead was sent, the next attempt now also waits at least 6 hours, so that no double lead is created. Before, it was retried after about 1 minute.
+* Reliability: a timeout while connecting, before anything was sent, gets the normal short delay again.
+
 = 1.0.0 =
 * First release.
 * Privacy: the page URL is sent without user name, password, query string and fragment; only a numeric `p` or `page_id` is kept.
@@ -137,6 +141,9 @@ Create a custom field on the Lead model (for example with Odoo Studio: `x_studio
 * Security: answers from Odoo larger than 2 MB, and XML answers with a DOCTYPE, are refused.
 
 == Upgrade Notice ==
+
+= 1.0.1 =
+Prevents a double lead in Odoo after a lost connection.
 
 = 1.0.0 =
 First release.

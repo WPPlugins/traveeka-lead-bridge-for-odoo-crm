@@ -11,8 +11,6 @@ namespace Traveeka\LeadBridge\Core\Odoo;
 
 use Traveeka\LeadBridge\Core\Http_Client;
 use Traveeka\LeadBridge\Core\Odoo_Exception;
-use Traveeka\LeadBridge\Core\Timeout_Exception;
-use Traveeka\LeadBridge\Core\Unreadable_Response_Exception;
 
 /**
  * Uses /xmlrpc/2/common (authenticate) and /xmlrpc/2/object (execute_kw).
@@ -123,9 +121,9 @@ final class Xmlrpc_Client implements Odoo_Client {
 				'authenticate',
 				array( $this->config->database, $this->config->username, $this->config->api_key, array() )
 			);
-		} catch ( Unreadable_Response_Exception | Timeout_Exception $e ) {
-			// The first call of a create() can be this one: nothing exists yet, so it is an ordinary temporary error.
-			throw new Odoo_Exception( $e->getMessage(), true, 0, '', $e );
+		} catch ( Odoo_Exception $e ) {
+			// The first call of a create() can be this one: nothing exists yet, so it is an ordinary error.
+			throw new Odoo_Exception( $e->getMessage(), $e->is_retryable(), 0, $e->get_odoo_error(), $e );
 		}
 
 		if ( ! is_int( $uid ) || $uid <= 0 ) {

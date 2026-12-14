@@ -38,7 +38,7 @@ final class WP_Http_Client implements Http_Client {
 	 *
 	 * @return Http_Response
 	 *
-	 * @throws Timeout_Exception When the server does not answer in time.
+	 * @throws Timeout_Exception When the request was sent, but no complete answer came.
 	 * @throws Transport_Exception On other network/TLS errors.
 	 * @throws Odoo_Exception When the server redirects.
 	 * @throws Unreadable_Response_Exception When the answer is too large.
@@ -62,8 +62,9 @@ final class WP_Http_Client implements Http_Client {
 		$response = wp_remote_post( $url, $args );
 
 		if ( is_wp_error( $response ) ) {
-			// WordPress has one error code for all network errors: only the text shows a timeout.
-			if ( preg_match( '/cURL error 28\b|timed out/i', $response->get_error_message() ) ) {
+			// WordPress has one error code for all network errors, so only the text shows whether the request was sent:
+			// a lost connection (18, 52, 55, 56, 92), or a timeout (28) that is not about making the connection.
+			if ( preg_match( '/cURL error (?:18|52|55|56|92):|cURL error 28: (?!Connection time|Resolving|Failed to connect|SSL connection)|fsocket timed out/i', $response->get_error_message() ) ) {
 				throw new Timeout_Exception( $response->get_error_message() ); // phpcs:ignore WordPress.Security.EscapeOutput.ExceptionNotEscaped -- Stored in the log and escaped on output.
 			}
 			throw new Transport_Exception( $response->get_error_message() ); // phpcs:ignore WordPress.Security.EscapeOutput.ExceptionNotEscaped -- Stored in the log and escaped on output.

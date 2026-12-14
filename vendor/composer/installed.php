@@ -3,7 +3,7 @@
         'name' => 'traveeka/lead-bridge-for-odoo-crm',
         'pretty_version' => 'dev-main',
         'version' => 'dev-main',
-        'reference' => '0e8e1311274c60f4a490b01f064ebdf419269918',
+        'reference' => 'e7398a74757fe78c077722c25f6fa222b0962ec9',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -13,7 +13,7 @@
         'traveeka/lead-bridge-for-odoo-crm' => array(
             'pretty_version' => 'dev-main',
             'version' => 'dev-main',
-            'reference' => '0e8e1311274c60f4a490b01f064ebdf419269918',
+            'reference' => 'e7398a74757fe78c077722c25f6fa222b0962ec9',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),

@@ -45,7 +45,7 @@ final class Lead_Submitter {
 	 * @return Submit_Result
 	 *
 	 * @throws Odoo_Exception When the lead cannot be created.
-	 * @throws Uncertain_Lead_Exception When creating the lead timed out.
+	 * @throws Uncertain_Lead_Exception When no complete answer came while creating the lead.
 	 */
 	public function submit( Lead_Data $data ): Submit_Result {
 		$warnings = array();
